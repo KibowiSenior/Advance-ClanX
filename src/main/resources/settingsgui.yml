@@ -1,0 +1,21 @@
+settings_menu:
+  title: "&0&lClanX &8» &7Settings"
+  items:
+    friendly_fire:
+      slot: 10
+      enabled: true
+    clan_color:
+      slot: 12
+      enabled: true
+    join_requests:
+      slot: 14
+      enabled: true
+    ally_friendly_fire:
+      slot: 19
+      enabled: true
+    clan_home:
+      slot: 21
+      enabled: true
+    member_list:
+      slot: 23
+      enabled: true

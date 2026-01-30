@@ -1,0 +1,67 @@
+main_menu:
+  title: "&0&lClanX &8» &7Main Menu"
+  items:
+    info:
+      slot: 11
+      material: PLAYER_HEAD
+      name: "&b&lClan Information"
+      lore:
+        - "&7View detailed statistics about"
+        - "&7your current clan."
+        - ""
+        - "&fClan: &b%clans_name%"
+        - "&fPoints: &a%clans_points%"
+        - ""
+        - "&eClick to view details!"
+    top:
+      slot: 13
+      material: NETHER_STAR
+      name: "&6&lClan Leaderboard"
+      lore:
+        - "&7Discover the most powerful"
+        - "&7clans in the kingdom."
+        - ""
+        - "&fTop Rank: &e#1 %clans_list_1_name%"
+        - ""
+        - "&eClick to open rankings!"
+    allies:
+      slot: 15
+      material: ARMOR_STAND
+      name: "&a&lClan Alliances"
+      lore:
+        - "&7Manage your diplomatic relations"
+        - "&7with other clans."
+        - ""
+        - "&fCurrent Allies: &7%clans_allies_list%"
+        - ""
+        - "&eClick to manage!"
+    all_clans:
+      slot: 22
+      material: BOOK
+      name: "&d&lGlobal Clan Directory"
+      lore:
+        - "&7Browse through all clans"
+        - "&7existing in the world."
+        - ""
+        - "&eClick to browse!"
+    settings:
+      slot: 26
+      material: COMPARATOR
+      name: "&c&lClan Management"
+      lore:
+        - "&7Configure your clan settings,"
+        - "&7permissions, and cosmetics."
+        - ""
+        - "&eClick to manage!"
+
+all_clans_menu:
+  title: "&0&lClanX &8» &7Directory"
+
+top_clans_menu:
+  title: "&0&lClanX &8» &7Leaderboard"
+
+allies_menu:
+  title: "&0&lClanX &8» &7Diplomacy"
+
+color_menu:
+  title: "&0&lClanX &8» &7Cosmetics"

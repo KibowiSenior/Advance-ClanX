@@ -1,0 +1,35 @@
+# AdvanceClans Configuration
+
+# Clan limits
+limits:
+  per_clan_member: 4
+  per_clan_ally: 4
+
+permissions:
+  # General permission for all clan commands (default fallback)
+  use: "clans.use"
+  
+  # Individual command permissions
+  create: "clans.create"
+  disband: "clans.disband"
+  invite: "clans.invite"
+  accept: "clans.accept"
+  kick: "clans.kick"
+  sethome: "clans.sethome"
+  home: "clans.home"
+  chat: "clans.chat"
+  leave: "clans.leave"
+  ally: "clans.ally"
+  info: "clans.info"
+  top: "clans.top"
+  point: "clans.point"
+  join: "clans.join"
+  cowner: "clans.cowner"
+  set: "clans.set"
+
+points:
+  kill: 5
+  death: -1
+
+database:
+  file: "clans.db"
